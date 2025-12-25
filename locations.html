@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Локации - Аромат</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Аромат</a>
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О кофейне</a></li>
+        <li><a href="menu.html">Меню</a></li>
+        <li><a href="gallery.html">Интерьеры</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+        <li><a href="locations.html">Локации</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <h2 class="fade-in">Наши кофейни в Москве</h2>
+    <p class="fade-in">У нас три уютные локации. Выберите ближайшую!</p>
+
+    <img src="images/map.png"
+         alt="Карта локаций" usemap="#cafes-map" class="fade-in">
+
+    <map name="cafes-map">
+      <area shape="circle" coords="469,150,26" href="#1" alt="1">
+      <area shape="circle" coords="237,527,26" href="#2" alt="2">
+      <area shape="circle" coords="653,510,25" href="#3" alt="3">
+    </map>
+
+    <div id="1" class="fade-in">
+      <h3>Первая точка</h3>
+      <p>ул. Мещанская, 10. Идеально для деловых встреч.</p>
+    </div>
+
+    <div id="2" class="fade-in">
+      <h3>Вторая точка</h3>
+      <p>ул. Ефремова 18. Тихо, много зелени, есть терраса.</p>
+    </div>
+
+    <div id="3" class="fade-in">
+      <h3>Третья точка</h3>
+      <p>Большой Симоновский пер., 2. Рядом прекрасный вид.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Кофейня “Аромат”</p>
+  </footer>
+</body>
+</html>
